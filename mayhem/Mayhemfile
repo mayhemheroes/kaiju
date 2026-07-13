@@ -1,0 +1,5 @@
+project: kaiju
+target: mkbwt
+
+cmds:
+  - cmd: /mayhem/mkbwt -n 1 -o /tmp/out @@
